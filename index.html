@@ -26,38 +26,37 @@ nav b{font-size:17px}
 nav .links{display:flex;gap:4px;flex-wrap:wrap}
 nav .links a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
 nav .links a:hover{background:var(--panel)}
-.hero{padding:48px 0 56px;border-bottom:6px solid var(--ink)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
-.hero figure{margin:0}
-.hero img{width:100%;max-width:420px;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block;margin:0 auto;border:10px solid var(--panel)}
-.hero h1{font-size:clamp(38px,6vw,56px);font-weight:700;margin-bottom:10px}
-.role{color:var(--acc);font-weight:600;font-size:19px;margin:0 0 20px}
-.hero p.sum{font-size:17px;max-width:60ch;margin:0 0 26px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px}
-.facts div{background:var(--panel);padding:14px 16px;border-radius:10px}
-.facts strong{display:block;font-size:28px;line-height:1.1}
-.facts span{color:var(--mute);font-size:14px}
+.hero{padding:56px 0 60px;border-bottom:6px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,72px);font-weight:700;margin-bottom:12px}
+.role{color:var(--acc);font-weight:600;font-size:20px;margin:0 0 20px}
+.hero p.sum{font-size:18px;max-width:60ch;margin:0 0 28px}
+.facts{display:grid;gap:12px}
+.facts div{background:var(--panel);padding:18px 20px;border-radius:12px}
+.facts strong{display:block;font-size:34px;line-height:1.1}
+.facts span{color:var(--mute);font-size:15px}
 .contact{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
 .btn.alt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.hero img{max-width:240px}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.facts{grid-template-columns:repeat(3,minmax(0,1fr))}.facts strong{font-size:26px}}
 @media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
-details.card{background:var(--panel);border-radius:12px;border:1px solid var(--line)}
-details.card summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start;min-height:44px}
-details.card summary::-webkit-details-marker{display:none}
-details.card h3{font-size:20px;font-weight:700}
-details.card .tag{display:block;color:var(--mute);font-size:15px;margin-top:6px;font-weight:400}
-.plus{flex:none;width:32px;height:32px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:20px;font-weight:600;color:var(--acc);transition:transform .2s}
-details[open] .plus{transform:rotate(45deg)}
-.card .body{padding:0 22px 22px;border-top:1px solid var(--line)}
-.card dl{margin:16px 0 0}
-.card dt{font-weight:700;color:var(--acc);font-size:14px;margin-top:14px}
-.card dd{margin:4px 0 0}
-.card ul,.card ol{margin:4px 0 0;padding-left:20px}
-.card li{margin-bottom:4px}
-.tools{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
-.tools button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:6px;margin-bottom:18px}
+@media(max-width:700px){.tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity}}
+.tabs button{flex:none;scroll-snap-align:start;font:inherit;font-weight:600;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.panel{background:var(--panel);border-radius:14px;border:1px solid var(--line);padding:28px}
+.panel h3{font-size:26px;margin-bottom:4px}
+.panel .tag{color:var(--mute);margin:0 0 22px}
+.cols{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr);gap:28px}
+.cols h4{margin:0 0 8px;color:var(--acc);font-size:15px}
+.cols ul,.cols ol{margin:0;padding-left:20px}
+.cols li{margin-bottom:6px}
+.cols .res{background:var(--bg);border-radius:10px;padding:16px;align-self:start}
+.cols .res p{margin:0}
+.pnav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;flex-wrap:wrap}
+.pnav button{font:inherit;font-weight:600;min-height:44px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.pnav span{color:var(--mute);align-self:center;font-size:14px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
 #experience{background:var(--panel)}
 .tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--ink);margin-left:8px}
 .tl>li{position:relative;padding:0 0 26px 28px}
@@ -101,29 +100,28 @@ footer{padding:20px 0;font-size:14px;color:var(--mute)}
 </nav>
 <header class="hero">
 <div class="wrap">
-<figure><img src="photo.jpg" onerror="this.style.display='none'" alt="Portrait of Nguyen Binh Minh"></figure>
 <div>
 <h1>Nguyen Binh Minh</h1>
 <p class="role">Legal Specialist · Corporate &amp; Commercial Law</p>
 <p class="sum">Legal specialist with three years of experience in corporate law, M&amp;A, commercial contracts, licensing and regulatory compliance, including one year working in the United Kingdom. I work with care and close focus to deliver high-quality legal work, and I am building my career toward becoming a professional corporate lawyer.</p>
-<div class="facts">
-<div><strong>3 years</strong><span>legal practice</span></div>
-<div><strong>1 year</strong><span>working in London</span></div>
-<div><strong>LL.M.</strong><span>Queen Mary University of London</span></div>
-</div>
 <div class="contact">
 <a class="btn" href="mailto:minhbng.work@gmail.com">minhbng.work@gmail.com</a>
 <a class="btn alt" href="tel:+84767220520">0767 220 520</a>
 </div>
+</div>
+<div class="facts">
+<div><strong>3 years</strong><span>legal practice</span></div>
+<div><strong>1 year</strong><span>working in London</span></div>
+<div><strong>LL.M.</strong><span>Queen Mary University of London</span></div>
 </div>
 </div>
 </header>
 <section id="expertise">
 <div class="wrap">
 <h2>Areas of expertise</h2>
-<p class="lead">Open a card to see the work I handle, how I approach it and what it gives clients. Descriptions focus on skills; no client information is disclosed.</p>
-<div class="tools"><button type="button" id="openAll">Open all</button><button type="button" id="closeAll">Close all</button></div>
-<div class="cards" id="cards"></div>
+<p class="lead">Choose an area to see the work I handle, how I approach it step by step and what it gives clients. Descriptions focus on skills; no client information is disclosed.</p>
+<div class="tabs" role="tablist" aria-label="Areas of expertise" id="tabs"></div>
+<div class="panel" role="tabpanel" id="panel" tabindex="0"></div>
 </div>
 </section>
 <section id="experience">
@@ -207,13 +205,22 @@ const roles=[
 const edu=[["2026 – Present","Judicial Academy, Vietnam","Lawyer Training Course"],["2024 – 2025","Queen Mary University of London","LL.M. in Commercial and Corporate Law"],["2018 – 2022","Sai Gon University","Bachelor of Laws in Business Law"]];
 const skills=["In-depth legal research & analysis","Systems thinking","Using AI to work more efficiently"];
 const li=a=>a.map(x=>`<li>${x}</li>`).join('');
-document.getElementById('cards').innerHTML=areas.map(a=>`<details class="card"><summary><span><h3>${a.t}</h3><span class="tag">${a.g}</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><dl><dt>What I handle</dt><dd><ul>${li(a.h)}</ul></dd><dt>How I work, step by step</dt><dd><ol>${li(a.w)}</ol></dd><dt>What clients get</dt><dd>${a.r}</dd></dl></div></details>`).join('');
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+tabs.innerHTML=areas.map((a,i)=>`<button type="button" role="tab" id="tab${i}" aria-controls="panel" aria-selected="false">${a.t}</button>`).join('');
+const btns=[...tabs.children];
+let cur=0;
+const show=(i,focus)=>{const a=areas[i];btns.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+panel.setAttribute('aria-labelledby','tab'+i);
+panel.innerHTML=`<h3>${a.t}</h3><p class="tag">${a.g}</p><div class="cols"><div><h4>What I handle</h4><ul>${li(a.h)}</ul></div><div><h4>How I work, step by step</h4><ol>${li(a.w)}</ol></div><div class="res"><h4>What clients get</h4><p>${a.r}</p></div></div><div class="pnav"><button type="button" id="prev">← ${areas[(i+areas.length-1)%areas.length].t}</button><span>${i+1} / ${areas.length}</span><button type="button" id="next">${areas[(i+1)%areas.length].t} →</button></div>`;
+document.getElementById('prev').onclick=()=>show((i+areas.length-1)%areas.length,true);
+document.getElementById('next').onclick=()=>show((i+1)%areas.length,true);
+if(focus)btns[i].focus();cur=i};
+btns.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+tabs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){show((cur+1)%areas.length,true);e.preventDefault()}if(e.key==='ArrowLeft'){show((cur+areas.length-1)%areas.length,true);e.preventDefault()}});
+show(0);
 document.getElementById('tl').innerHTML=roles.map((r,i)=>`<li><details${i===0?' open':''}><summary><h3>${r.c}, ${r.p}</h3><span class="when">${r.d}</span><span class="pos">${r.r}</span><span class="hint">Click to see details</span></summary>${r.g.map(g=>`<div class="grp"><h4>${g[0]}</h4><ul>${li(g[1])}</ul></div>`).join('')}</details></li>`).join('');
 document.getElementById('edu').innerHTML=edu.map(e=>`<div><small>${e[0]}</small><b>${e[1]}</b><span>${e[2]}</span></div>`).join('');
 document.getElementById('skills').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
-const all=o=>document.querySelectorAll('#cards details').forEach(d=>d.open=o);
-document.getElementById('openAll').addEventListener('click',()=>all(true));
-document.getElementById('closeAll').addEventListener('click',()=>all(false));
 }
 </script>
 </body>
