@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Binh Minh – Legal Specialist</title>
+<meta name="description" content="Online CV of Nguyen Binh Minh, legal specialist in corporate and commercial law in Ho Chi Minh City, Vietnam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#221f1c);--ink:light-dark(#141414,#f1ede8);--mute:light-dark(#4f4a45,#b9b2aa);--line:light-dark(#cfcac3,#3a3530);--acc:light-dark(#b3311a,#ef6a4f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1}
+a{color:var(--acc)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700;margin-bottom:8px}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 28px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+nav b{font-size:17px}
+nav .links{display:flex;gap:4px;flex-wrap:wrap}
+nav .links a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500}
+nav .links a:hover{background:var(--panel)}
+.hero{padding:48px 0 56px;border-bottom:6px solid var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.hero figure{margin:0}
+.hero img{width:100%;max-width:420px;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block;margin:0 auto;border:10px solid var(--panel)}
+.hero h1{font-size:clamp(38px,6vw,56px);font-weight:700;margin-bottom:10px}
+.role{color:var(--acc);font-weight:600;font-size:19px;margin:0 0 20px}
+.hero p.sum{font-size:17px;max-width:60ch;margin:0 0 26px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px}
+.facts div{background:var(--panel);padding:14px 16px;border-radius:10px}
+.facts strong{display:block;font-size:28px;line-height:1.1}
+.facts span{color:var(--mute);font-size:14px}
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn.alt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.hero img{max-width:240px}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+details.card{background:var(--panel);border-radius:12px;border:1px solid var(--line)}
+details.card summary{list-style:none;cursor:pointer;padding:20px 22px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start;min-height:44px}
+details.card summary::-webkit-details-marker{display:none}
+details.card h3{font-size:20px;font-weight:700}
+details.card .tag{display:block;color:var(--mute);font-size:15px;margin-top:6px;font-weight:400}
+.plus{flex:none;width:32px;height:32px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:20px;font-weight:600;color:var(--acc);transition:transform .2s}
+details[open] .plus{transform:rotate(45deg)}
+.card .body{padding:0 22px 22px;border-top:1px solid var(--line)}
+.card dl{margin:16px 0 0}
+.card dt{font-weight:700;color:var(--acc);font-size:14px;margin-top:14px}
+.card dd{margin:4px 0 0}
+.card ul,.card ol{margin:4px 0 0;padding-left:20px}
+.card li{margin-bottom:4px}
+.tools{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tools button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+#experience{background:var(--panel)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--ink);margin-left:8px}
+.tl>li{position:relative;padding:0 0 26px 28px}
+.tl>li::before{content:"";position:absolute;left:-11px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--acc);border:3px solid var(--panel)}
+.tl details summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;min-height:44px}
+.tl details summary::-webkit-details-marker{display:none}
+.tl h3{font-size:21px}
+.tl .when{color:var(--mute);font-weight:600}
+.tl .pos{width:100%;color:var(--acc);font-weight:600}
+.tl .hint{width:100%;font-size:14px;color:var(--mute)}
+.tl details[open] .hint{display:none}
+.grp{margin-top:14px}
+.grp h4{margin:0 0 4px;font-size:16px}
+.grp ul{margin:0;padding-left:18px}
+.grp li{margin-bottom:4px}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px}
+.edu{display:grid;gap:12px}
+.edu div,.side div.box{background:var(--panel);border-radius:12px;padding:18px 20px;border:1px solid var(--line)}
+.edu small{color:var(--mute);font-weight:600;font-size:14px}
+.edu b{display:block;font-size:18px;margin-top:2px}
+.edu span{color:var(--acc);font-weight:500}
+.side{display:grid;gap:12px;align-content:start}
+.side h3{font-size:18px;margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{background:var(--bg);padding:8px 12px;border-radius:999px;font-weight:500}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+#contact{background:var(--ink);color:var(--bg)}
+#contact h2{color:var(--bg)}
+#contact p{color:var(--bg);opacity:.85;max-width:60ch}
+#contact .rows{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#contact .btn{background:var(--bg);color:var(--ink)}
+footer{padding:20px 0;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+<div class="wrap">
+<b>Nguyen Binh Minh</b>
+<div class="links"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<figure><img src="photo.jpg" onerror="this.style.display='none'" alt="Portrait of Nguyen Binh Minh"></figure>
+<div>
+<h1>Nguyen Binh Minh</h1>
+<p class="role">Legal Specialist · Corporate &amp; Commercial Law</p>
+<p class="sum">Legal specialist with three years of experience in corporate law, M&amp;A, commercial contracts, licensing and regulatory compliance, including one year working in the United Kingdom. I work with care and close focus to deliver high-quality legal work, and I am building my career toward becoming a professional corporate lawyer.</p>
+<div class="facts">
+<div><strong>3 years</strong><span>legal practice</span></div>
+<div><strong>1 year</strong><span>working in London</span></div>
+<div><strong>LL.M.</strong><span>Queen Mary University of London</span></div>
+</div>
+<div class="contact">
+<a class="btn" href="mailto:minhbng.work@gmail.com">minhbng.work@gmail.com</a>
+<a class="btn alt" href="tel:+84767220520">0767 220 520</a>
+</div>
+</div>
+</div>
+</header>
+<section id="expertise">
+<div class="wrap">
+<h2>Areas of expertise</h2>
+<p class="lead">Open a card to see the work I handle, how I approach it and what it gives clients. Descriptions focus on skills; no client information is disclosed.</p>
+<div class="tools"><button type="button" id="openAll">Open all</button><button type="button" id="closeAll">Close all</button></div>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+<section id="experience">
+<div class="wrap">
+<h2>Experience</h2>
+<p class="lead">Click a role to see the responsibilities in each area.</p>
+<ol class="tl" id="tl"></ol>
+</div>
+</section>
+<section id="education">
+<div class="wrap two">
+<div>
+<h2>Education</h2>
+<p class="lead">Legal training in Vietnam and the United Kingdom.</p>
+<div class="edu" id="edu"></div>
+</div>
+<div class="side">
+<h2>Skills</h2>
+<p class="lead" style="margin-bottom:12px">How I work across every matter.</p>
+<div class="box"><h3>Core skills</h3><div class="pills" id="skills"></div></div>
+<div class="box"><h3>Certification</h3><div class="pills"><span>IELTS 7.0</span></div></div>
+</div>
+</div>
+</section>
+<section id="contact">
+<div class="wrap">
+<h2>Let's talk</h2>
+<p>I am open to legal roles in corporate and commercial law. Email or call me directly.</p>
+<div class="rows">
+<a class="btn" href="mailto:minhbng.work@gmail.com">Email: minhbng.work@gmail.com</a>
+<a class="btn" href="tel:+84767220520">Phone: 0767 220 520</a>
+</div>
+</div>
+</section>
+<footer><div class="wrap">© Nguyen Binh Minh · Ho Chi Minh City, Vietnam</div></footer>
+<script>
+{
+const areas=[
+{t:"Contracts & M&A",g:"Commercial contracts, M&A agreements, NDAs and non-competes",
+h:["Construction, sale of goods, processing, cooperation, services, sports and real estate contracts","M&A agreements for deals typically worth over VND 3 billion","Non-disclosure (NDA) and non-compete (NCA) agreements"],
+w:["Clarify the client's commercial goals, the deal structure and which side the client is on before writing a single clause.","Draft every key clause with the 5W1H method: Who is bound, What must be done, When, Where, Why (the purpose that guides interpretation) and How it is performed, checked and enforced. This keeps each clause workable in practice, not just on paper.","Test the risk allocation clause by clause: liability, penalties and damages, termination, force majeure, governing law and dispute resolution.","Check the draft against mandatory Vietnamese law so that no term is void or unenforceable.","For M&A, set out conditions precedent, payment tranches and closing deliverables in a clear sequence.","Mark up in track changes with a short reason for each edit, in Vietnamese and English, and support the client through each negotiation round."],
+r:"Contracts that protect the client's lawful rights and interests, and M&A deals that move to completion smoothly."},
+{t:"Personal data protection",g:"Data processing agreements and privacy policies",
+h:["Data processing agreements between the parties","Personal data protection policies for websites, apps and e-commerce platforms"],
+w:["Map the data flows: what personal data is collected, from whom, for what purpose and who receives it.","Identify each party's role in the processing, the legal basis and the consent required.","Draft the data processing agreement: scope, security measures, sub-processing, breach notification, and return or deletion of data.","Write the privacy policy in plain language and align the consent wording used on the website or app.","Check the full document set against current Vietnamese data protection law before release."],
+r:"Data processing that complies with current Vietnamese law and lowers the risk of administrative penalties."},
+{t:"Business registration & e-commerce licensing",g:"Enterprise registration, platform registration and intermediary e-commerce licences",
+h:["E-commerce matters for clients in education, energy and power, healthcare, AI and innovative technology","Notification and registration of e-commerce platforms, and business licences for intermediary e-commerce services","Full sets of mandatory platform policies: operating rules, data protection, complaint handling","Issuing and amending enterprise registration certificates: capital increases and reductions, conversion of company type, changes of business lines and more"],
+w:["Classify the client's business model to decide which procedure applies: notification, platform registration or a business licence.","Build a document checklist and collect the corporate and operational information needed from the client.","Draft the mandatory policy set tailored to the model and the client's sector, rather than copying a generic template.","Prepare the dossier, file it on the online portal and answer every request for supplementation until approval.","For enterprise registration, review the charter and internal approvals, then prepare and file the change dossier."],
+r:"Filings completed end to end, and platforms that launch on a compliant legal footing in regulated sectors."},
+{t:"Corporate governance & ESOP",g:"Internal corporate documents, meetings and employee share plans",
+h:["Charters, governance regulations, meeting minutes and resolutions of the Members' Council or General Meeting of Shareholders","ESOP share issuances for employees of unlisted joint stock companies","Day-to-day legal questions from company management"],
+w:["Review the charter and internal rules against the Law on Enterprises and flag gaps.","Prepare meeting notices, agendas, minutes and resolutions with the correct quorum and voting thresholds.","For ESOP, set eligibility, allocation and transfer restrictions, prepare the required approvals and issuance documents, and update the shareholder register.","Answer management's questions with short written opinions that state the legal basis."],
+r:"Successful ESOP projects and governance documents that hold up to legal scrutiny."},
+{t:"Employment",g:"Employment contracts, labour rules, resignation and discipline",
+h:["Employment contracts and internal labour rules","Advice on resignation, termination and labour discipline"],
+w:["Review contracts and labour rules against the Labour Code 2019 and how the company actually operates.","Draft or revise the documents, keeping company-specific rules where the law allows them.","For terminations and discipline, check the legal grounds, the evidence and each procedural step before the employer acts.","Prepare the minutes, notices and decisions for each step."],
+r:"Labour rules, terminations and disciplinary actions that are lawful, limiting the risk of later disputes."},
+{t:"Out-of-court dispute resolution",g:"Strategy, communications and negotiation for high-value disputes",
+h:["High-value disputes arising from commercial contracts, employment relationships and capital-contribution partnerships"],
+w:["Analyse the documents and facts to assess the client's legal position and exposure.","Build a strategic plan covering overall handling, communications and negotiation scenarios.","Draft correspondence and replies to the other side and its counsel.","Feed the lessons back into contracts and governance documents to prevent similar disputes."],
+r:"Reduced risk exposure for clients and fewer repeat disputes."}
+];
+const roles=[
+{c:"Potekyu Law Firm",p:"Ho Chi Minh City, Vietnam",d:"01/2026 – Present",r:"Legal Specialist",g:[
+["Contract drafting & review",["Lead drafting and review of construction, sale of goods, processing, cooperation, services, sports and real estate contracts, applying the 5W1H method to every key clause","Draft M&A agreements for deals typically worth over VND 3 billion","Draft NDAs and non-compete agreements"]],
+["Personal data protection",["Draft data processing agreements and privacy policies for websites, apps and e-commerce platforms","Advise on parties' roles, legal basis and consent for compliant data processing"]],
+["Business registration & e-commerce licensing",["Prepare and file enterprise registration issuances and amendments","Handle e-commerce platform notification, registration and intermediary e-commerce licences for clients in education, energy and power, healthcare, AI and innovative technology","Draft full sets of mandatory platform policies"]],
+["Corporate governance",["Ensure charters, governance rules, minutes and resolutions comply with corporate law","Advise on ESOP issuances for unlisted joint stock companies","Answer day-to-day legal questions from management"]],
+["Employment",["Draft employment contracts and internal labour rules; advise on resignation and discipline"]],
+["Out-of-court dispute resolution",["Build strategy, communications and negotiation plans for high-value disputes"]]]},
+{c:"qLegal",p:"London, United Kingdom",d:"2024 – 2025",r:"Legal Assistant",g:[
+["Contract drafting & review",["Assisted in drafting and reviewing international commercial contracts and cooperation agreements, identifying risks and proposing solutions for early-stage businesses"]],
+["Compliance advisory",["Organised workshops on personal data protection, employment and intellectual property law to help start-up founders understand the rules that apply to them"]]]},
+{c:"KNA Law Firm",p:"Ho Chi Minh City, Vietnam",d:"2022 – 2023",r:"Paralegal",g:[
+["Contract drafting & review",["Drafted and reviewed sale of goods, services and premises lease contracts, checking penalty, damages and termination clauses before signing"]],
+["Business registration",["Advised on and filed enterprise registration amendments: legal representative, head office, charter capital, business lines and more"]],
+["Corporate advisory",["Supported ongoing compliance advice to corporate clients"]],
+["Dispute resolution",["Supported senior lawyers in litigation by researching case files and drafting procedural documents"]]]}
+];
+const edu=[["2026 – Present","Judicial Academy, Vietnam","Lawyer Training Course"],["2024 – 2025","Queen Mary University of London","LL.M. in Commercial and Corporate Law"],["2018 – 2022","Sai Gon University","Bachelor of Laws in Business Law"]];
+const skills=["In-depth legal research & analysis","Systems thinking","Using AI to work more efficiently"];
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+document.getElementById('cards').innerHTML=areas.map(a=>`<details class="card"><summary><span><h3>${a.t}</h3><span class="tag">${a.g}</span></span><span class="plus" aria-hidden="true">+</span></summary><div class="body"><dl><dt>What I handle</dt><dd><ul>${li(a.h)}</ul></dd><dt>How I work, step by step</dt><dd><ol>${li(a.w)}</ol></dd><dt>What clients get</dt><dd>${a.r}</dd></dl></div></details>`).join('');
+document.getElementById('tl').innerHTML=roles.map((r,i)=>`<li><details${i===0?' open':''}><summary><h3>${r.c}, ${r.p}</h3><span class="when">${r.d}</span><span class="pos">${r.r}</span><span class="hint">Click to see details</span></summary>${r.g.map(g=>`<div class="grp"><h4>${g[0]}</h4><ul>${li(g[1])}</ul></div>`).join('')}</details></li>`).join('');
+document.getElementById('edu').innerHTML=edu.map(e=>`<div><small>${e[0]}</small><b>${e[1]}</b><span>${e[2]}</span></div>`).join('');
+document.getElementById('skills').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
+const all=o=>document.querySelectorAll('#cards details').forEach(d=>d.open=o);
+document.getElementById('openAll').addEventListener('click',()=>all(true));
+document.getElementById('closeAll').addEventListener('click',()=>all(false));
+}
+</script>
+</body>
+</html>
